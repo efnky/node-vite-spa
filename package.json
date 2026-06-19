@@ -1,0 +1,14 @@
+{
+  "name": "node-vite-spa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "serve": "14.2.3"
+  },
+  "devDependencies": {
+    "vite": "5.4.2"
+  }
+}
